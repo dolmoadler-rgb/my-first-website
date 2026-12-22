@@ -1,1 +1,17 @@
-body {background-color: cornsilk;}
+body {
+    background-color: cornsilk;
+     display: grid;
+    justify-content: center;
+    align-items: center
+    height:50vh;
+}
+h1 {
+    color: aqua;
+}
+p {
+    color: black;
+}
+body {
+    background-color: rgb(212, 243, 255);
+}
+{background-color}
